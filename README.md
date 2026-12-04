@@ -1,5 +1,7 @@
 # VisionRx Guesstimate (Complete Prototype)
 
+> **Not medical advice; not a prescription tool.** This prototype gives rough, uncalibrated guesses from a headset display and your own responses. It cannot replace an eye exam or an optometrist's prescription. Speculative / educational use only.
+
 A more complete Apple Vision Pro (visionOS) app for rough contact / glasses prescription guesstimation using only the device display and user responses.
 
 ## What’s included

@@ -1,4 +1,4 @@
-# VisionRx Guesstimate (Complete Prototype)
+# VisionRx Guesstimate
 
 > **Not medical advice; not a prescription tool.** This prototype gives rough, uncalibrated guesses from a headset display and your own responses. It cannot replace an eye exam or an optometrist's prescription. Speculative / educational use only.
 

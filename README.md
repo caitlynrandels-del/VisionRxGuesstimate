@@ -40,8 +40,3 @@ VisionRxGuesstimate/
 - Extend as needed (better psychophysics, monocular occlusion prompts, Oroboro integration, etc.).
 
 This version is substantially more complete than the first draft and ready for iterative refinement on-device.
-
-## Copyright / License
-Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
-
-Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
